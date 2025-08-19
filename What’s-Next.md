@@ -1,4 +1,4 @@
-##### `⚙️ chrome_ext/`  
-A Chrome extension will serve as the central hub for the competition: featuring access to videos, AI assistants, learning resources, and real-time updates for participants and instructors.
+##### `⚙️ backend/`  
+After finishing [the landing page (using GitHub Pages)](https://fepecas.github.io/senasoft/), the next step in the evolution of this framework is going beyond natural-language prompts. Now, creating a backend to expose some services that can be consumed from Actions (i.e. OpenIA) will be the next experiment. At some point, this same server can be in charge of serving the MCP/A2A services.
 ##### `⚙️ talk_flow/`  
 A feedback pipeline built with `n8n` to collect participant and instructor insights — from kickoff to final awards — ensuring we stay closely attuned to the learning experience.
